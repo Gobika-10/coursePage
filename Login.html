@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='sign.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src='main.js'></script>
+
+</head>
+
+<body>
+    <form class="signup-form">
+        <h2 id="formTitle">Login Page</h2>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+                title="Please enter a valid email address (e.g., name@domain.com)" aria-describedby="emailError"
+                required>
+            <p id="com" class="error"></p>
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" minlength="8"
+                pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}"
+                title="Password must be at least 8 characters long and include uppercase, lowercase, number, and special character"
+                aria-describedby="passwordError" required>
+            <small id="passwordError" class="error"></small>
+        </div>
+        <button type="submit" class="btn primary">Login</button>
+
+        <p style="margin-top: 40px;"><i class="fa-solid fa-arrow-left"></i> <a href="MainPage.html" id="back">Back to Home</a></p>
+
+
+</html>
