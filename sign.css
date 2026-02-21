@@ -6,8 +6,6 @@
 html {
   scroll-behavior: smooth;
 }
-
-
 body{
     justify-self: center;
     margin-top: 50px;
@@ -24,7 +22,6 @@ body{
     border-radius: 10px;
     background-color: white;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-
 }
 .form-group{
     margin-bottom: 15px;
